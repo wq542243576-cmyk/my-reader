@@ -1,0 +1,19 @@
+{
+  "name": "拾光阅读",
+  "short_name": "拾光阅读",
+  "description": "跨平台电子书阅读器，支持 txt / epub / mobi / pdf",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "shiguang-reader",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4ee",
+  "theme_color": "#f6f4ee",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
